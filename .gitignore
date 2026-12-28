@@ -1,0 +1,13 @@
+**/.terraform/
+*.tfstate*
+*.tfplan
+*.tfvars*
+*.log
+*.zip
+*.xml
+*.json
+*.csv
+*.pem
+.env
+results/
+__pycache__/
